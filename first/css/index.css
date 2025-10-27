@@ -1,0 +1,63 @@
+.wrapper{
+    margin: 0 auto;
+    width: 1500px;
+}
+/* 开头标题 */
+.title {
+    background: linear-gradient(to right, #2563eb, #6167f1);
+}
+.header{
+    width: 1500px;
+    height: 165px;
+}
+.title .header h1{
+    width: 1500px;
+    font-size: 53px;
+    color: #fff;
+    margin-left: 8px;
+    padding-top: 20px;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 0 #000;
+}
+.title .header p{
+    font-size: 20px;
+    color: #f0f5ff;
+    margin-left: 8px;
+    font-weight:400;
+}
+/* 开头导航栏 */
+.title .nav{
+    width: 100%;
+    height: 50px;
+    background-color: #1f355d;
+}
+.title .nav ul{
+    display: flex;
+}
+.title .nav li a{
+    font-size: 15px;
+    color: #fff;
+    line-height: 50px;
+    padding: 6px 12px;
+}
+.title .nav li a:hover{
+    color: orange;
+}
+
+/* 统一内边距 */
+.padding{
+    padding: 20px;
+}
+/* HTML */
+.html{
+    height: 1000px;
+    background-color: antiquewhite;
+    margin: 24px 14px 0 14px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 4px rgb(0, 0, 0,0.5);
+}
+.html h2{
+    color: #2666e4;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #2666e4;
+}
